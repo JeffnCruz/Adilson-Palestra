@@ -1,0 +1,163 @@
+<!-- 
+  REFERÊNCIA: Seção FAQ do Liora Home Care
+  Stack: HTML + CSS customizado + Tailwind CDN
+  Dependências: iconify-icon (solar:alt-arrow-down-linear)
+  
+  INSTRUÇÕES PARA O ANTIGRAVITY:
+  Recriar esta seção no projeto atual.
+  Preservar: estrutura do accordion, animação de abertura/fechamento, tipografia, espaçamentos.
+  Adaptar: cores, fontes e textos para o projeto atual.
+-->
+
+<!-- ===================== CSS DA SEÇÃO ===================== -->
+<style>
+.final-conversion-faq {
+  margin-top: 44px;
+  padding: 40px 42px 10px;
+  background: rgba(252, 250, 247, 0.78);
+  border: 1px solid rgba(216, 209, 199, 0.82);
+  box-shadow:
+    0 12px 28px rgba(82, 96, 79, 0.04),
+    0 3px 10px rgba(82, 96, 79, 0.025);
+  clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+}
+
+.final-conversion-faq-head {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.final-conversion-faq-title {
+  margin: 0 0 12px;
+  color: var(--hc-text, #2f312d);
+  font-size: clamp(2.2rem, 3.8vw, 3.4rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+  font-weight: 500;
+}
+
+.final-conversion-faq-description {
+  margin: 0 auto;
+  max-width: 44ch;
+  color: rgba(47, 49, 45, 0.68);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.final-conversion-faq-list {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.final-conversion-faq-item {
+  border-bottom: 1px solid rgba(216, 209, 199, 0.72);
+}
+
+.final-conversion-faq-item:last-child {
+  border-bottom: none;
+}
+
+.final-conversion-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  color: var(--hc-text, #2f312d);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.final-conversion-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.final-conversion-faq-icon {
+  color: rgba(126, 128, 120, 0.7);
+  transition: transform 180ms ease, color 180ms ease;
+  flex: 0 0 auto;
+}
+
+.final-conversion-faq-item[open] .final-conversion-faq-icon {
+  transform: rotate(180deg);
+  color: #6f7f6d;
+}
+
+.final-conversion-faq-answer {
+  padding: 0 42px 22px 0;
+  color: rgba(47, 49, 45, 0.68);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 720px) {
+  .final-conversion-faq {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+  .final-conversion-faq-answer {
+    padding-right: 0;
+  }
+}
+</style>
+
+<!-- ===================== HTML DA SEÇÃO ===================== -->
+<div class="final-conversion-faq">
+  <div class="final-conversion-faq-head">
+    <h3 class="final-conversion-faq-title">Common questions.</h3>
+    <p class="final-conversion-faq-description">
+      A few final details to make the process feel even easier before you request your quote.
+    </p>
+  </div>
+
+  <div class="final-conversion-faq-list">
+    <details class="final-conversion-faq-item">
+      <summary>
+        <span>What is included in a standard recurring visit?</span>
+        <iconify-icon class="final-conversion-faq-icon" icon="solar:alt-arrow-down-linear" width="18"></iconify-icon>
+      </summary>
+      <div class="final-conversion-faq-answer">
+        Our recurring visits typically include dusting surfaces, vacuuming and mopping floors, sanitizing
+        bathrooms, wiping kitchen exteriors, and restoring the home to a calm, polished baseline.
+      </div>
+    </details>
+
+    <details class="final-conversion-faq-item">
+      <summary>
+        <span>Do I need to be home during the service?</span>
+        <iconify-icon class="final-conversion-faq-icon" icon="solar:alt-arrow-down-linear" width="18"></iconify-icon>
+      </summary>
+      <div class="final-conversion-faq-answer">
+        No. Many clients prefer to provide a key, entry code, or lockbox access so they can return to a fully
+        refreshed space without interrupting their day.
+      </div>
+    </details>
+
+    <details class="final-conversion-faq-item">
+      <summary>
+        <span>Do you bring your own supplies and equipment?</span>
+        <iconify-icon class="final-conversion-faq-icon" icon="solar:alt-arrow-down-linear" width="18"></iconify-icon>
+      </summary>
+      <div class="final-conversion-faq-answer">
+        Yes. We arrive fully equipped with modern, carefully selected products and professional tools. We can also
+        accommodate preferred products for specific surfaces when needed.
+      </div>
+    </details>
+
+    <details class="final-conversion-faq-item">
+      <summary>
+        <span>How often can I book service?</span>
+        <iconify-icon class="final-conversion-faq-icon" icon="solar:alt-arrow-down-linear" width="18"></iconify-icon>
+      </summary>
+      <div class="final-conversion-faq-answer">
+        We offer weekly, bi-weekly, monthly, and one-time services depending on your needs. Custom care cadences
+        are also available for homes with more specific routines.
+      </div>
+    </details>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #BBA88E;
+  --color-dark: #182126;
+  --color-secondary-dark: #4A5559;
+  --color-neutral: #8B8C8C;
+  --color-light: #FAFAFA;
+  --font-manrope: "Manrope", sans-serif;
+  --font-baskervville: "Baskervville", serif;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
