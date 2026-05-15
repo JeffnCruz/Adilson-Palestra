@@ -31,7 +31,7 @@ export default function GrowthPartner() {
 
         <AnimatedSection direction="right" delay={0.2} className="flex-1 w-full flex justify-end">
           <img 
-            src="/adilson-souza.jpg" 
+            src="/images/adilson-souza.jpg" 
             alt="Adilson Souza" 
             className="w-full max-w-lg aspect-square object-cover rounded-xl shadow-lg"
           />

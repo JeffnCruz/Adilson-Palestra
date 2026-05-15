@@ -6,8 +6,8 @@ export default function Hero() {
       <div className="absolute inset-0 bg-cover bg-center opacity-80 bg-[url(https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/variants/08f0e618-c8f0-4948-b2e8-28376317b11c/1600w.jpg)]"></div>
       <div className="absolute top-0 right-0 bottom-0 left-0 bg-[#182126] overflow-hidden">
         <img
-          src="/banner.jpg"
-          alt="Banner Background"
+          src="/images/banner.jpg"
+          alt="Palestra de Adilson Souza"
           className="absolute inset-0 w-full h-full object-cover opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#182126]/50 via-[#182126]/10 to-transparent"></div>

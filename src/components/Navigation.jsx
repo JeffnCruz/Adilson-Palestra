@@ -37,7 +37,7 @@ export default function Navigation() {
     <nav className={`w-full z-50 transition-all duration-300 ${isScrolled ? 'fixed top-0 py-4 bg-[#182126]/85 backdrop-blur-md border-b border-white/10 shadow-lg' : 'absolute py-8 bg-transparent'}`}>
       <div className={`max-w-7xl mx-auto px-8 flex justify-between items-center text-white transition-all duration-300 ${isScrolled ? '' : 'mix-blend-difference'}`}>
         <a href="#" className="flex items-center relative z-[60]">
-          <img src="/logo.svg" alt="Adilson Souza" className="h-[22px]" />
+          <img src="/images/logo.svg" alt="Adilson Souza" className="h-[22px]" />
         </a>
         
         {/* Menu Desktop */}

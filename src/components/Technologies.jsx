@@ -2,10 +2,10 @@ import AnimatedSection from './AnimatedSection';
 
 export default function Technologies() {
   const techs = [
-    { tag: "Metodologia", title: "Dinâmicas de Grupo", desc: "Aplicação prática de conceitos psicológicos", img: "/tech-1.jpg" },
-    { tag: "Foco", title: "Segurança Psicológica", desc: "Criação de ambientes de confiança", img: "/tech-2.jpg" },
-    { tag: "Estratégia", title: "Gestão de Crise", desc: "Ferramentas para lidar com alta pressão", img: "/tech-3.jpg" },
-    { tag: "Performance", title: "Foco e Atenção", desc: "Técnicas de concentração e produtividade", img: "/tech-4.jpg" }
+    { tag: "Metodologia", title: "Dinâmicas de Grupo", desc: "Aplicação prática de conceitos psicológicos", img: "/images/tech-1.jpg" },
+    { tag: "Foco", title: "Segurança Psicológica", desc: "Criação de ambientes de confiança", img: "/images/tech-2.jpg" },
+    { tag: "Estratégia", title: "Gestão de Crise", desc: "Ferramentas para lidar com alta pressão", img: "/images/tech-3.jpg" },
+    { tag: "Performance", title: "Foco e Atenção", desc: "Técnicas de concentração e produtividade", img: "/images/tech-4.jpg" }
   ];
 
   return (

@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="bg-[#FAFAFA] pt-24 pb-12 px-8 border-t border-[#8B8C8C]">
       <AnimatedSection className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
         <div className="col-span-1 md:col-span-2">
-          <img src="/logo.svg" alt="Adilson Souza" className="h-[22px] mb-6 invert opacity-90" />
+          <img src="/images/logo.svg" alt="Adilson Souza" className="h-[22px] mb-6 invert opacity-90" />
         </div>
         
         <div>
