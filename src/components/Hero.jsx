@@ -20,7 +20,7 @@ export default function Hero() {
             Palestras corporativas com base na psicologia e na aplicação prática para reduzir estresse, aumentar engajamento e melhorar resultados da sua equipe.
           </p>
           <div className="flex flex-wrap items-center gap-6">
-            <a href="#" className="border border-white/50 text-white text-[16px] font-light tracking-wide px-8 py-3 rounded-full hover:bg-white hover:text-[#1A1A1A] transition-colors duration-500">
+            <a href="https://wa.me/5511913291700" target="_blank" rel="noopener noreferrer" className="border border-white/50 text-white text-[16px] font-light tracking-wide px-8 py-3 rounded-full hover:bg-white hover:text-[#1A1A1A] transition-colors duration-500">
               Solicitar proposta
             </a>
           </div>

@@ -10,7 +10,7 @@ export default function ContactCTA() {
             Se você busca uma abordagem estratégica, prática e alinhada com os desafios reais do seu time, vamos conversar.
           </p>
           <div className="flex justify-center">
-            <a href="#" className="inline-block border border-white/20 text-white text-[16px] tracking-widest px-10 py-4 rounded-full hover:bg-white hover:text-[#182126] transition-all duration-500">
+            <a href="https://wa.me/5511913291700" target="_blank" rel="noopener noreferrer" className="inline-block border border-white/20 text-white text-[16px] tracking-widest px-10 py-4 rounded-full hover:bg-white hover:text-[#182126] transition-all duration-500">
               Solicitar proposta
             </a>
           </div>

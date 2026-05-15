@@ -7,7 +7,7 @@ export default function Technologies() {
   ];
 
   return (
-    <section className="overflow-hidden text-white bg-[#182126] pt-14 px-8 pb-0">
+    <section id="metodologia" className="overflow-hidden text-white bg-[#182126] pt-14 px-8 pb-0">
       <div className="max-w-7xl mx-auto">
         <div className="flex justify-between items-end mb-16">
           <div>

@@ -28,7 +28,7 @@ export default function Profiles() {
   ];
 
   return (
-    <section className="pt-16 pb-32 px-8 max-w-7xl mx-auto border-b border-[#EBE9E4]">
+    <section id="conteudo" className="pt-16 pb-32 px-8 max-w-7xl mx-auto border-b border-[#EBE9E4]">
       <div className="text-center mb-20">
         <div className="mb-6">
           <span className="inline-block border border-gray-400 rounded px-3 py-1 text-[11px] text-gray-600 font-manrope uppercase tracking-widest">

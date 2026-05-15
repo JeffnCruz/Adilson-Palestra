@@ -1,6 +1,6 @@
 export default function GrowthPartner() {
   return (
-    <section className="py-32 px-8 max-w-7xl mx-auto">
+    <section id="sobre" className="py-32 px-8 max-w-7xl mx-auto">
       <div className="flex flex-col lg:flex-row gap-20 items-center">
         <div className="flex-1 space-y-6">
           <div className="inline-block border border-[#8B8C8C] text-[#182126]/70 text-[11px] px-3 py-1 uppercase tracking-widest rounded-sm mb-2">
@@ -15,10 +15,10 @@ export default function GrowthPartner() {
           
           <div className="space-y-5 text-base text-[#182126]/70 leading-relaxed">
             <p>
-              Psicólogo com atuação em contextos de alta pressão — atendimento clínico individual, famílias em situações de crise e organizações que precisam de mais do que motivação.
+              Psicólogo com atuação em contextos de alta pressão, incluindo atendimento clínico individual, famílias em situações de crise e organizações que precisam de mais do que motivação.
             </p>
             <p>
-              Ao longo da trajetória, percebeu um padrão: as empresas investem em treinamentos técnicos, mas ignoram o fator que mais afeta performance — o estado emocional de quem executa.
+              Ao longo da trajetória, percebeu um padrão: as empresas investem em treinamentos técnicos, mas ignoram o fator que mais afeta a performance, que é o estado emocional de quem executa.
             </p>
           </div>
 

@@ -6,14 +6,14 @@ export default function TreatmentUniverses() {
     },
     {
       before: "Gestor que reage mal, gera medo e aumenta a rotatividade",
-      after: "Liderança que sustenta o time — e não é a causa do problema"
+      after: "Liderança que sustenta o time e não é a causa do problema"
     },
     {
       before: "Conflitos que consomem tempo de gestão e deterioram a colaboração",
       after: "Relações mais claras, comunicação mais direta, menos ruído operacional"
     },
     {
-      before: "Talentos que pedem demissão por esgotamento — não por salário",
+      before: "Talentos que pedem demissão por esgotamento, não por salário",
       after: "Engajamento sustentado e retenção dos profissionais que importam"
     }
   ];
