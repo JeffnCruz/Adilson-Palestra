@@ -1,3 +1,5 @@
+import AnimatedSection from './AnimatedSection';
+
 export default function Hero() {
   return (
     <header className="relative min-h-[100dvh] md:min-h-screen flex items-end pt-24 pb-36 md:pb-28 overflow-hidden bg-[#182126]">
@@ -12,7 +14,7 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-8 flex flex-col lg:flex-row justify-between items-center gap-16 lg:gap-8">
-        <div className="max-w-5xl text-white">
+        <AnimatedSection delay={0.2} direction="up" className="max-w-5xl text-white">
           <h1 className="font-baskervville text-[32px] md:text-[60px] font-normal tracking-tight leading-tight mb-6">
             Saúde mental não é benefício.<br className="hidden md:block" /> É estratégia de performance.
           </h1>
@@ -24,7 +26,7 @@ export default function Hero() {
               Solicitar proposta
             </a>
           </div>
-        </div>
+        </AnimatedSection>
 
 
       </div>

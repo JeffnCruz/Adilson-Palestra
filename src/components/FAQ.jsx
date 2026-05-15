@@ -1,4 +1,5 @@
 import React from 'react';
+import AnimatedSection from './AnimatedSection';
 
 export default function FAQ() {
   const faqs = [
@@ -27,13 +28,16 @@ export default function FAQ() {
   return (
     <section className="py-32 px-8 bg-[#FAFAFA]">
       <div className="max-w-4xl mx-auto">
-        <h2 className="font-baskervville font-medium text-[44px] tracking-tight text-center mb-16 text-[#182126]">
-          Dúvidas
-        </h2>
+        <AnimatedSection>
+          <h2 className="font-baskervville font-medium text-[44px] tracking-tight text-center mb-16 text-[#182126]">
+            Dúvidas
+          </h2>
+        </AnimatedSection>
 
         <div className="space-y-4">
           {faqs.map((faq, index) => (
-            <details key={index} className="group bg-[#F2F3F2] rounded-lg overflow-hidden transition-all duration-300" open={index === 0}>
+            <AnimatedSection key={index} delay={index * 0.1}>
+              <details className="group bg-[#F2F3F2] rounded-lg overflow-hidden transition-all duration-300" open={index === 0}>
               <summary className="list-none cursor-pointer p-8 flex items-center justify-between gap-4 select-none">
                 <span className="font-manrope font-medium text-lg text-[#182126]">
                   {faq.q}
@@ -48,6 +52,7 @@ export default function FAQ() {
                 </p>
               </div>
             </details>
+            </AnimatedSection>
           ))}
         </div>
       </div>

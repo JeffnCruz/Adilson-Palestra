@@ -1,7 +1,9 @@
+import AnimatedSection from './AnimatedSection';
+
 export default function Footer() {
   return (
     <footer className="bg-[#FAFAFA] pt-24 pb-12 px-8 border-t border-[#8B8C8C]">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+      <AnimatedSection className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
         <div className="col-span-1 md:col-span-2">
           <img src="/logo.svg" alt="Adilson Souza" className="h-[22px] mb-6 invert opacity-90" />
         </div>
@@ -23,11 +25,11 @@ export default function Footer() {
             <li><a href="https://wa.me/5511913291700" target="_blank" rel="noopener noreferrer" className="hover:text-[#BBA88E] transition-colors">Contato</a></li>
           </ul>
         </div>
-      </div>
+      </AnimatedSection>
 
-      <div className="max-w-7xl mx-auto pt-8 border-t border-[#8B8C8C] text-[14px] text-[#4A5559] text-center">
+      <AnimatedSection delay={0.2} className="max-w-7xl mx-auto pt-8 border-t border-[#8B8C8C] text-[14px] text-[#4A5559] text-center">
         <p>© 2024 Adilson Souza. Todos os direitos reservados.</p>
-      </div>
+      </AnimatedSection>
     </footer>
   );
 }

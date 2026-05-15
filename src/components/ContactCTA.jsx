@@ -1,8 +1,10 @@
+import AnimatedSection from './AnimatedSection';
+
 export default function ContactCTA() {
   return (
     <section className="pt-32 pb-14 px-8 bg-[#FAFAFA]">
       <div className="max-w-7xl mx-auto bg-[#182126] rounded-xl py-24 px-8 text-center">
-        <div className="max-w-3xl mx-auto">
+        <AnimatedSection className="max-w-3xl mx-auto">
           <h2 className="font-baskervville font-medium text-[44px] tracking-tight mb-8 text-white leading-tight">
             Transforme saúde mental em resultado dentro da sua empresa
           </h2>
@@ -14,7 +16,7 @@ export default function ContactCTA() {
               Solicitar proposta
             </a>
           </div>
-        </div>
+        </AnimatedSection>
       </div>
     </section>
   );

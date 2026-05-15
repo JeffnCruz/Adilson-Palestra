@@ -1,8 +1,10 @@
+import AnimatedSection from './AnimatedSection';
+
 export default function GrowthPartner() {
   return (
     <section id="sobre" className="py-32 px-8 max-w-7xl mx-auto">
       <div className="flex flex-col lg:flex-row gap-20 items-center">
-        <div className="flex-1 space-y-6">
+        <AnimatedSection direction="left" className="flex-1 space-y-6">
           <div className="inline-block border border-[#8B8C8C] text-[#182126]/70 text-[11px] px-3 py-1 uppercase tracking-widest rounded-sm mb-2">
             Sobre
           </div>
@@ -25,15 +27,15 @@ export default function GrowthPartner() {
           <p className="text-[22px] font-baskervville font-semibold italic text-[#182126] pt-6 leading-snug">
             "Meu trabalho é aplicar psicologia de forma estratégica. Não para fazer as pessoas se sentirem bem por um dia, mas para mudar como elas funcionam sob pressão."
           </p>
-        </div>
+        </AnimatedSection>
 
-        <div className="flex-1 w-full flex justify-end">
+        <AnimatedSection direction="right" delay={0.2} className="flex-1 w-full flex justify-end">
           <img 
             src="/adilson-souza.jpg" 
             alt="Adilson Souza" 
             className="w-full max-w-lg aspect-square object-cover rounded-xl shadow-lg"
           />
-        </div>
+        </AnimatedSection>
       </div>
     </section>
   );
