@@ -24,7 +24,7 @@ export default function GrowthPartner() {
             </p>
           </div>
 
-          <p className="text-[22px] font-baskervville font-semibold italic text-[#182126] pt-6 leading-snug">
+          <p className="text-[22px] font-baskervville font-semibold italic text-[#1a1a1a] pt-6 leading-snug">
             "Meu trabalho é aplicar psicologia de forma estratégica. Não para fazer as pessoas se sentirem bem por um dia, mas para mudar como elas funcionam sob pressão."
           </p>
         </AnimatedSection>

@@ -20,45 +20,45 @@ export default function WhyDeltanova() {
             </p>
           </AnimatedSection>
 
-        {/* Card 1 */}
-        <AnimatedSection delay={0.1} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
-          <p className="font-baskervville text-[20px] leading-tight text-[#182126]">
-            Afastamentos e absenteísmo que crescem a cada trimestre
-          </p>
-          <div className="w-12 h-1 bg-[#182126] mt-8"></div>
-        </AnimatedSection>
+          {/* Card 1 */}
+          <AnimatedSection delay={0.1} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
+            <p className="font-baskervville text-[20px] md:text-[24px] font-light leading-[32px] text-[#1a1a1a]">
+              Afastamentos e absenteísmo que crescem a cada trimestre.
+            </p>
+            <div className="w-12 h-1 bg-[#182126] mt-8"></div>
+          </AnimatedSection>
 
-        {/* Card 2 */}
-        <AnimatedSection delay={0.2} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
-          <p className="font-baskervville text-[20px] leading-tight text-[#182126]">
-            Turnover elevado e perda de talentos que custam caro repor
-          </p>
-          <div className="w-12 h-1 bg-[#182126] mt-8"></div>
-        </AnimatedSection>
+          {/* Card 2 */}
+          <AnimatedSection delay={0.2} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
+            <p className="font-baskervville text-[20px] md:text-[24px] font-light leading-[32px] text-[#1a1a1a]">
+              Turnover elevado e perda de talentos que custam caro a reposição.
+            </p>
+            <div className="w-12 h-1 bg-[#182126] mt-8"></div>
+          </AnimatedSection>
 
-        {/* Card 3 (Wide) */}
-        <AnimatedSection delay={0.3} className="md:col-span-2 bg-[#E5E6E5] rounded-lg p-10 flex flex-col justify-between min-h-[220px]">
-          <p className="font-baskervville text-[24px] leading-tight text-[#182126]">
-            Clima deteriorado que drena energia e dificulta colaboração
-          </p>
-          <div className="w-12 h-1 bg-[#182126] mt-8"></div>
-        </AnimatedSection>
+          {/* Card 3 (Wide) */}
+          <AnimatedSection delay={0.3} className="md:col-span-2 bg-[#E5E6E5] rounded-lg p-8 md:p-10 flex flex-col justify-between min-h-[220px]">
+            <p className="font-baskervville text-[20px] md:text-[24px] font-light leading-[32px] text-[#1a1a1a]">
+              Clima deteriorado que drena energia e dificulta colaboração.
+            </p>
+            <div className="w-12 h-1 bg-[#182126] mt-8"></div>
+          </AnimatedSection>
 
-        {/* Card 4 */}
-        <AnimatedSection delay={0.4} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
-          <p className="font-baskervville text-[20px] leading-tight text-[#182126]">
-            Queda de produtividade e dificuldade crônica de foco
-          </p>
-          <div className="w-12 h-1 bg-[#182126] mt-8"></div>
-        </AnimatedSection>
+          {/* Card 4 */}
+          <AnimatedSection delay={0.4} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
+            <p className="font-baskervville text-[20px] md:text-[24px] font-light leading-[32px] text-[#1a1a1a]">
+              Queda de produtividade e dificuldade crônica de foco.
+            </p>
+            <div className="w-12 h-1 bg-[#182126] mt-8"></div>
+          </AnimatedSection>
 
-        {/* Card 5 */}
-        <AnimatedSection delay={0.5} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
-          <p className="font-baskervville text-[20px] leading-tight text-[#182126]">
-            Lideranças que travam diante da pressão e contaminam o time
-          </p>
-          <div className="w-12 h-1 bg-[#182126] mt-8"></div>
-        </AnimatedSection>
+          {/* Card 5 */}
+          <AnimatedSection delay={0.5} className="bg-[#E5E6E5] rounded-lg p-8 flex flex-col justify-between min-h-[220px]">
+            <p className="font-baskervville text-[20px] md:text-[24px] font-light leading-[32px] text-[#1a1a1a]">
+              Lideranças que travam diante da pressão e contaminam o time.
+            </p>
+            <div className="w-12 h-1 bg-[#182126] mt-8"></div>
+          </AnimatedSection>
         </div>
       </div>
     </section>
